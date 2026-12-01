@@ -1,9 +1,11 @@
 # Scene Graph - Dataset/Benchmark
 
-92 Papers.
+94 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1408 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.39488) | DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing | 0 |
+| 1402 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.35289) | BrainSG: Beyond Object to Relation Understanding via Multimodal Vision-Brain Scene Graph Generation | 0 |
 | 1388 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.25408) | FG-GraphBench: Benchmarking and Enhancing Fine-Grained Visual Understanding with Multimodal Scene Graphs | 0 |
 | 1383 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.15418) | ChartGalaxy++: A Richly Annotated Dataset for Chart Understanding and Generation | 0 |
 | 1377 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.09511) | V-STORM: A Structure-Aware Grounded Chain of Thought Dataset for Faithful and Fine-Grained Spatio-Temporal Video Reasoning | 0 |

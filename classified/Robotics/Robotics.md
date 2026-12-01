@@ -1,9 +1,11 @@
 # Robotics
 
-193 Papers.
+195 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1405 | 26.11 | Robotics | Robotic Perception | 🤖 | [📎](http://arxiv.org/abs/2611.37380) | Reusing Scene-Graph Readouts Across Asynchronous Robot Updates | 0 |
+| 1404 | 26.11 | Robotics | General | 🤖 | [📎](http://arxiv.org/abs/2611.37268) | VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction | 0 |
 | 1393 | 26.11 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2611.29912) | SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems | 0 |
 | 1379 | 26.11 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2611.10547) | HSGNav: Hypothesis Scene Graphs for Multi-Scale Lifelong Navigation under Object Relocation | 0 |
 | 1370 | 26.11 | Robotics | General | 🤖 | [📎](http://arxiv.org/abs/2611.02056) | Do Embodied VLMs Actually Use Their Scene-Graph Memory? | 0 |

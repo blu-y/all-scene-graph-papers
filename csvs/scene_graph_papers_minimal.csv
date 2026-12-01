@@ -1,4 +1,11 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1408,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2611.39488 ,DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing,0,laya,
+1407,Reasoning,Others,http://arxiv.org/abs/2611.39028 ,O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs,0,laya,
+1406,Others,AR/VR,http://arxiv.org/abs/2611.37505 ,Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications,0,laya,
+1405,Robotics,Robotic Perception,http://arxiv.org/abs/2611.37380 ,Reusing Scene-Graph Readouts Across Asynchronous Robot Updates,0,laya,
+1404,Robotics,General,http://arxiv.org/abs/2611.37268 ,VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction,0,laya,
+1403,Scene Graph,Synthesis,http://arxiv.org/abs/2611.37241 ,Scene-Graph Steering for Video Diffusion Models,0,laya,
+1402,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2611.35289 ,BrainSG: Beyond Object to Relation Understanding via Multimodal Vision-Brain Scene Graph Generation,0,laya,
 1401,Reasoning,VQA,http://arxiv.org/abs/2611.34745 ,How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?,0,laya,
 1400,Others,Autonomous Vehicles,http://arxiv.org/abs/2611.33878 ,Off the Driven Path: Transferable Road Understanding in Driving VLAs,0,laya,
 1399,Scene Graph,Representation,http://arxiv.org/abs/2611.33835 ,3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding,0,laya,

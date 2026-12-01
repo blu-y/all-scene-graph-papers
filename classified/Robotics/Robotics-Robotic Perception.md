@@ -1,9 +1,10 @@
 # Robotics - Robotic Perception
 
-13 Papers.
+14 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1405 | 26.11 | Robotics | Robotic Perception | 🤖 | [📎](http://arxiv.org/abs/2611.37380) | Reusing Scene-Graph Readouts Across Asynchronous Robot Updates | 0 |
 | 1331 | 26.09 | Robotics | Robotic Perception | 🤖 | [📎](http://arxiv.org/abs/2609.37419) | Towards Spatial Perception for Heterogeneous Robot Collaboration in Subterranean Mining Environments | 0 |
 | 1169 | 26.06 | Robotics | Robotic Perception | 🤖 | [📎](http://arxiv.org/abs/2606.09134) | From USD Scenes to Knowledge Graphs: Zero-Shot Ontology Grounding with LLMs | 0 |
 | 1168 | 26.06 | Robotics | Robotic Perception | 🤖 | [📎](http://arxiv.org/abs/2606.08666) | Language as a Sensor: Calibrated Spatial Belief Estimation in 3D Scenes from Natural Language | 0 |

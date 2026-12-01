@@ -1,9 +1,10 @@
 # Others - AR/VR
 
-9 Papers.
+10 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1406 | 26.11 | Others | AR/VR | 🤖 | [📎](http://arxiv.org/abs/2611.37505) | Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications | 0 |
 | 1311 | 26.09 | Others | AR/VR | 🤖 | [📎](http://arxiv.org/abs/2609.19815) | SnapPhysics: A Physics-Aware Scene Graph from a Single View for Interactive Mixed Reality Scenes | 0 |
 | 1077 | 26.03 | Others | AR/VR | 🤖 | [📎](http://arxiv.org/abs/2603.22839) | MultiCam: On-the-fly Multi-Camera Pose Estimation Using Spatiotemporal Overlaps of Known Objects | 0 |
 | 1048 | 26.03 | Others | AR/VR | 👤 | [📎](http://arxiv.org/abs/2603.07627) | Task Breakpoint Generation using Origin-Centric Graph in Virtual Reality Recordings for Adaptive Playback | 0 |

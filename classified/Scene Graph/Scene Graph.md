@@ -1,9 +1,12 @@
 # Scene Graph
 
-687 Papers.
+690 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1408 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.39488) | DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing | 0 |
+| 1403 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.37241) | Scene-Graph Steering for Video Diffusion Models | 0 |
+| 1402 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.35289) | BrainSG: Beyond Object to Relation Understanding via Multimodal Vision-Brain Scene Graph Generation | 0 |
 | 1399 | 26.11 | Scene Graph | Representation | 🤖 | [📎](http://arxiv.org/abs/2611.33835) | 3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding | 0 |
 | 1396 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.30964) | Graph2Scene: Relation-Aware Text-to-Image Generation with Graph-Guided Diffusion Model | 0 |
 | 1395 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.30613) | CineAct: Interaction-State Agents for Playable, Branching Film Generation | 0 |

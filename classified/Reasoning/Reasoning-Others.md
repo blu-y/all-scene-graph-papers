@@ -1,9 +1,10 @@
 # Reasoning - Others
 
-12 Papers.
+13 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1407 | 26.11 | Reasoning | Others | 🤖 | [📎](http://arxiv.org/abs/2611.39028) | O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs | 0 |
 | 1363 | 26.10 | Reasoning | Others | 🤖 | [📎](http://arxiv.org/abs/2610.30606) | CMAR-search: Commonsense and Memory Augmented Reasoning for Object Search in Dynamic Interactive Environments | 0 |
 | 1116 | 26.05 | Reasoning | Others | 🤖 | [📎](http://arxiv.org/abs/2605.07575) | Response-G1: Explicit Scene Graph Modeling for Proactive Streaming Video Understanding | 0 |
 | 987 | 25.12 | Reasoning | Others | 👤 | [📎](http://arxiv.org/abs/2512.18613) | Text2Graph VPR: A Text-to-Graph Expert System for Explainable Place Recognition in Changing Environments | 0 |

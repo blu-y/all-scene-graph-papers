@@ -1,9 +1,10 @@
 # Scene Graph - Synthesis
 
-102 Papers.
+103 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1403 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.37241) | Scene-Graph Steering for Video Diffusion Models | 0 |
 | 1396 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.30964) | Graph2Scene: Relation-Aware Text-to-Image Generation with Graph-Guided Diffusion Model | 0 |
 | 1395 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.30613) | CineAct: Interaction-State Agents for Playable, Branching Film Generation | 0 |
 | 1394 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.30241) | SonicRender: Structured and Time-Grounded Rendering of Multi-Event Audio Scene Generation | 0 |

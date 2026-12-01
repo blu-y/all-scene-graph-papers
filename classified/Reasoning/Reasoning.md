@@ -1,9 +1,10 @@
 # Reasoning
 
-254 Papers.
+255 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1407 | 26.11 | Reasoning | Others | 🤖 | [📎](http://arxiv.org/abs/2611.39028) | O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs | 0 |
 | 1401 | 26.11 | Reasoning | VQA | 🤖 | [📎](http://arxiv.org/abs/2611.34745) | How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering? | 0 |
 | 1391 | 26.11 | Reasoning | Scene Understanding | 🤖 | [📎](http://arxiv.org/abs/2611.28673) | ViewAgent3D: A Training-Free Multi-View Pipeline for 3D Scene Understanding | 0 |
 | 1385 | 26.11 | Reasoning | Reasoning | 🤖 | [📎](http://arxiv.org/abs/2611.15680) | SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol | 0 |
