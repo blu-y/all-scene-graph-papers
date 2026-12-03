@@ -1,9 +1,11 @@
 # Others
 
-268 Papers.
+270 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1411 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.01178) | Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs | 0 |
+| 1409 | 26.11 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2611.41523) | Interpreting Driving World Models with Spatial Block-Sparse Features | 0 |
 | 1406 | 26.11 | Others | AR/VR | 🤖 | [📎](http://arxiv.org/abs/2611.37505) | Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications | 0 |
 | 1400 | 26.11 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2611.33878) | Off the Driven Path: Transferable Road Understanding in Driving VLAs | 0 |
 | 1398 | 26.11 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2611.32369) | Visual-State Graph Memory for Streaming Video Understanding | 0 |

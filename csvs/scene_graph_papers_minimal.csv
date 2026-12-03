@@ -1,4 +1,10 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1414,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.03828 ,EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding,0,laya,
+1413,Scene Graph,Scene Graph Generation,http://arxiv.org/abs/2612.01741 ,From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction,0,laya,
+1412,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.01472 ,Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs,0,laya,
+1411,Others,Weakly Related,http://arxiv.org/abs/2612.01178 ,Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs,0,laya,
+1410,Scene Graph,Dynamic Scene Graph,http://arxiv.org/abs/2612.00182 ,PumpKin: Shared-Dynamics Imagination Approach to Long-tailed Video Scene Graph Generation,0,laya,
+1409,Others,Autonomous Vehicles,http://arxiv.org/abs/2611.41523 ,Interpreting Driving World Models with Spatial Block-Sparse Features,0,laya,
 1408,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2611.39488 ,DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing,0,laya,
 1407,Reasoning,Others,http://arxiv.org/abs/2611.39028 ,O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs,0,laya,
 1406,Others,AR/VR,http://arxiv.org/abs/2611.37505 ,Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications,0,laya,

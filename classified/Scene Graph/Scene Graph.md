@@ -1,9 +1,13 @@
 # Scene Graph
 
-690 Papers.
+694 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1414 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.03828) | EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding | 0 |
+| 1413 | 26.12 | Scene Graph | Scene Graph Generation | 🤖 | [📎](http://arxiv.org/abs/2612.01741) | From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction | 0 |
+| 1412 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.01472) | Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs | 0 |
+| 1410 | 26.12 | Scene Graph | Dynamic Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.00182) | PumpKin: Shared-Dynamics Imagination Approach to Long-tailed Video Scene Graph Generation | 0 |
 | 1408 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.39488) | DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing | 0 |
 | 1403 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.37241) | Scene-Graph Steering for Video Diffusion Models | 0 |
 | 1402 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.35289) | BrainSG: Beyond Object to Relation Understanding via Multimodal Vision-Brain Scene Graph Generation | 0 |

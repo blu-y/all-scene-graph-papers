@@ -1,9 +1,11 @@
 # Scene Graph - 3D Scene Graph
 
-176 Papers.
+178 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1414 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.03828) | EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding | 0 |
+| 1412 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.01472) | Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs | 0 |
 | 1384 | 26.11 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2611.15429) | IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision | 0 |
 | 1382 | 26.11 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2611.13903) | Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs | 0 |
 | 1360 | 26.10 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2610.27696) | PanoGraphGS: Unifying Panoptic Segmentation and Hierarchical 3D Scene Graphs with Gaussian Splatting | 0 |

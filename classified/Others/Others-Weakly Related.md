@@ -1,9 +1,10 @@
 # Others - Weakly Related
 
-62 Papers.
+63 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1411 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.01178) | Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs | 0 |
 | 1398 | 26.11 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2611.32369) | Visual-State Graph Memory for Streaming Video Understanding | 0 |
 | 1397 | 26.11 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2611.32022) | Beyond Before-and-After Images: Evaluating Temporal Grounding in a Lightweight VLM for Disaster Assessment | 0 |
 | 1387 | 26.11 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2611.22543) | JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling | 0 |
