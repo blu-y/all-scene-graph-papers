@@ -1,9 +1,10 @@
 # Others - Not Related
 
-37 Papers.
+38 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1421 | 26.12 | Others | Not Related | 🤖 | [📎](http://arxiv.org/abs/2612.07980) | AOPSI: Assisted On-Policy Self-Improvement for World Action Models | 0 |
 | 1386 | 26.11 | Others | Not Related | 🤖 | [📎](http://arxiv.org/abs/2611.21996) | Beyond Appearance: Where Forest Visual Place Recognition Actually Fails | 0 |
 | 1368 | 26.11 | Others | Not Related | 🤖 | [📎](http://arxiv.org/abs/2611.00685) | Text-to-music Generation via Structured Captions AND Interpretable Evaluation | 0 |
 | 1188 | 26.06 | Others | Not Related | 🤖 | [📎](http://arxiv.org/abs/2606.22856) | G-MASt3R-SfM: Graph-based View Pruning and Multi-stage Optimization for Robust SfM | 0 |

@@ -1,4 +1,10 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1421,Others,Not Related,http://arxiv.org/abs/2612.07980 ,AOPSI: Assisted On-Policy Self-Improvement for World Action Models,0,laya,
+1420,Scene Graph,Dynamic Scene Graph,http://arxiv.org/abs/2612.07782 ,EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation,0,laya,
+1419,Reasoning,Captioning,http://arxiv.org/abs/2612.07641 ,VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs,0,laya,
+1418,Scene Graph,Scene Graph Generation,http://arxiv.org/abs/2612.07312 ,Geometry-Guided Relational Reasoning for Open-Vocabulary Scene Graph Generation,0,laya,
+1417,Reasoning,Others,http://arxiv.org/abs/2612.07247 ,Neuro-Symbolic Out-of-Distribution Detection via Scene Graph Reasoning,0,laya,
+1416,Others,AR/VR,http://arxiv.org/abs/2612.06614 ,RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality,0,laya,
 1415,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.04994 ,In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments,0,laya,
 1414,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.03828 ,EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding,0,laya,
 1413,Scene Graph,Scene Graph Generation,http://arxiv.org/abs/2612.01741 ,From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction,0,laya,

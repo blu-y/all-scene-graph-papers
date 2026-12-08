@@ -1,9 +1,11 @@
 # Others
 
-270 Papers.
+272 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1421 | 26.12 | Others | Not Related | 🤖 | [📎](http://arxiv.org/abs/2612.07980) | AOPSI: Assisted On-Policy Self-Improvement for World Action Models | 0 |
+| 1416 | 26.12 | Others | AR/VR | 🤖 | [📎](http://arxiv.org/abs/2612.06614) | RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality | 0 |
 | 1411 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.01178) | Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs | 0 |
 | 1409 | 26.11 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2611.41523) | Interpreting Driving World Models with Spatial Block-Sparse Features | 0 |
 | 1406 | 26.11 | Others | AR/VR | 🤖 | [📎](http://arxiv.org/abs/2611.37505) | Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications | 0 |

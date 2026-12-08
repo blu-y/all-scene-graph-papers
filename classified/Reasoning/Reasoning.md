@@ -1,9 +1,11 @@
 # Reasoning
 
-255 Papers.
+257 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1419 | 26.12 | Reasoning | Captioning | 🤖 | [📎](http://arxiv.org/abs/2612.07641) | VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs | 0 |
+| 1417 | 26.12 | Reasoning | Others | 🤖 | [📎](http://arxiv.org/abs/2612.07247) | Neuro-Symbolic Out-of-Distribution Detection via Scene Graph Reasoning | 0 |
 | 1407 | 26.11 | Reasoning | Others | 🤖 | [📎](http://arxiv.org/abs/2611.39028) | O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs | 0 |
 | 1401 | 26.11 | Reasoning | VQA | 🤖 | [📎](http://arxiv.org/abs/2611.34745) | How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering? | 0 |
 | 1391 | 26.11 | Reasoning | Scene Understanding | 🤖 | [📎](http://arxiv.org/abs/2611.28673) | ViewAgent3D: A Training-Free Multi-View Pipeline for 3D Scene Understanding | 0 |

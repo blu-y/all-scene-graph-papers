@@ -1,9 +1,10 @@
 # Reasoning - Captioning
 
-28 Papers.
+29 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1419 | 26.12 | Reasoning | Captioning | 🤖 | [📎](http://arxiv.org/abs/2612.07641) | VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs | 0 |
 | 1278 | 26.09 | Reasoning | Captioning | 🤖 | [📎](http://arxiv.org/abs/2609.00709) | Controllable Image Captioning with Prompt-Conditioned Scene Rewards | 0 |
 | 1071 | 26.03 | Reasoning | Captioning | 🤖 | [📎](http://arxiv.org/abs/2603.20887) | Scene Graph-guided SegCaptioning Transformer with Fine-grained Alignment for Controllable Video Segmentation and Captioning | 0 |
 | 935 | 25.10 | Reasoning | Captioning | 👤 | [📎](http://arxiv.org/abs/2510.19060) | PoSh: Using Scene Graphs To Guide LLMs-as-a-Judge For Detailed Image Descriptions | 0 |
