@@ -1,9 +1,11 @@
 # Scene Graph
 
-697 Papers.
+699 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1423 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.10820) | SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation | 0 |
+| 1422 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.09378) | Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models | 0 |
 | 1420 | 26.12 | Scene Graph | Dynamic Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.07782) | EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation | 0 |
 | 1418 | 26.12 | Scene Graph | Scene Graph Generation | 🤖 | [📎](http://arxiv.org/abs/2612.07312) | Geometry-Guided Relational Reasoning for Open-Vocabulary Scene Graph Generation | 0 |
 | 1415 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.04994) | In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments | 0 |

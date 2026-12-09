@@ -1,4 +1,6 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1423,Scene Graph,Synthesis,http://arxiv.org/abs/2612.10820 ,"SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation",0,laya,
+1422,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2612.09378 ,Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models,0,laya,
 1421,Others,Not Related,http://arxiv.org/abs/2612.07980 ,AOPSI: Assisted On-Policy Self-Improvement for World Action Models,0,laya,
 1420,Scene Graph,Dynamic Scene Graph,http://arxiv.org/abs/2612.07782 ,EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation,0,laya,
 1419,Reasoning,Captioning,http://arxiv.org/abs/2612.07641 ,VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs,0,laya,
