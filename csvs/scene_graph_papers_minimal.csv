@@ -1,4 +1,11 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1430,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.15420 ,Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics,0,laya,
+1429,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.14580 ,AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction,0,laya,
+1428,Reasoning,Reasoning,http://arxiv.org/abs/2612.14188 ,When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models,0,laya,
+1427,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2612.13455 ,ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes,0,laya,
+1426,Robotics,Manipulation,http://arxiv.org/abs/2612.13192 ,GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling,0,laya,
+1425,Robotics,Navigation,http://arxiv.org/abs/2612.12086 ,HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration,0,laya,
+1424,Reasoning,Reasoning,http://arxiv.org/abs/2612.11792 ,Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models,0,laya,
 1423,Scene Graph,Synthesis,http://arxiv.org/abs/2612.10820 ,"SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation",0,laya,
 1422,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2612.09378 ,Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models,0,laya,
 1421,Others,Not Related,http://arxiv.org/abs/2612.07980 ,AOPSI: Assisted On-Policy Self-Improvement for World Action Models,0,laya,

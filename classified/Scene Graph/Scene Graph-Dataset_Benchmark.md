@@ -1,9 +1,10 @@
 # Scene Graph - Dataset/Benchmark
 
-95 Papers.
+96 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1427 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.13455) | ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes | 0 |
 | 1422 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.09378) | Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models | 0 |
 | 1408 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.39488) | DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing | 0 |
 | 1402 | 26.11 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2611.35289) | BrainSG: Beyond Object to Relation Understanding via Multimodal Vision-Brain Scene Graph Generation | 0 |

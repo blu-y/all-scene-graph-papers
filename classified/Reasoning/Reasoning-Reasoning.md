@@ -1,9 +1,11 @@
 # Reasoning - Reasoning
 
-51 Papers.
+53 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1428 | 26.12 | Reasoning | Reasoning | 🤖 | [📎](http://arxiv.org/abs/2612.14188) | When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models | 0 |
+| 1424 | 26.12 | Reasoning | Reasoning | 🤖 | [📎](http://arxiv.org/abs/2612.11792) | Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models | 0 |
 | 1385 | 26.11 | Reasoning | Reasoning | 🤖 | [📎](http://arxiv.org/abs/2611.15680) | SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol | 0 |
 | 1350 | 26.10 | Reasoning | Reasoning | 🤖 | [📎](http://arxiv.org/abs/2610.13910) | When VLMs Destroy What They Know: Spatial Representations Fall Below Lexical Priors | 0 |
 | 1302 | 26.09 | Reasoning | Reasoning | 🤖 | [📎](http://arxiv.org/abs/2609.18328) | Visual Compliance via Executable Safety Rule Entailment | 0 |

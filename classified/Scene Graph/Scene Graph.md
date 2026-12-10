@@ -1,9 +1,12 @@
 # Scene Graph
 
-699 Papers.
+702 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1430 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.15420) | Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics | 0 |
+| 1429 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.14580) | AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction | 0 |
+| 1427 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.13455) | ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes | 0 |
 | 1423 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.10820) | SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation | 0 |
 | 1422 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.09378) | Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models | 0 |
 | 1420 | 26.12 | Scene Graph | Dynamic Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.07782) | EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation | 0 |
