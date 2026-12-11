@@ -1,9 +1,10 @@
 # Scene Graph - 3D Scene Graph
 
-181 Papers.
+182 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1434 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.16950) | Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs | 0 |
 | 1430 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.15420) | Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics | 0 |
 | 1429 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.14580) | AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction | 0 |
 | 1415 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.04994) | In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments | 0 |

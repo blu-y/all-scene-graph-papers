@@ -1,9 +1,12 @@
 # Scene Graph - Synthesis
 
-104 Papers.
+107 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1435 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.17240) | PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents | 0 |
+| 1433 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.16496) | Unlocking Compositional Visual Generation via Reinforcement Learning | 0 |
+| 1431 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.16032) | CultureSim: Diverse Cultural Visual Generation via Perspective Simulation | 0 |
 | 1423 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.10820) | SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation | 0 |
 | 1403 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.37241) | Scene-Graph Steering for Video Diffusion Models | 0 |
 | 1396 | 26.11 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2611.30964) | Graph2Scene: Relation-Aware Text-to-Image Generation with Graph-Guided Diffusion Model | 0 |

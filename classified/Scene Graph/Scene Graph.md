@@ -1,9 +1,14 @@
 # Scene Graph
 
-702 Papers.
+707 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1435 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.17240) | PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents | 0 |
+| 1434 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.16950) | Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs | 0 |
+| 1433 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.16496) | Unlocking Compositional Visual Generation via Reinforcement Learning | 0 |
+| 1432 | 26.12 | Scene Graph | Scene Graph Generation | 🤖 | [📎](http://arxiv.org/abs/2612.16466) | OmniSG: Omni-modal Scene Graph Parser | 0 |
+| 1431 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.16032) | CultureSim: Diverse Cultural Visual Generation via Perspective Simulation | 0 |
 | 1430 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.15420) | Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics | 0 |
 | 1429 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.14580) | AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction | 0 |
 | 1427 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.13455) | ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes | 0 |

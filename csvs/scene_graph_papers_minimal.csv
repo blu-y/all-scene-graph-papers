@@ -1,4 +1,9 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1435,Scene Graph,Synthesis,http://arxiv.org/abs/2612.17240 ,PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents,0,laya,
+1434,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.16950 ,Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs,0,laya,
+1433,Scene Graph,Synthesis,http://arxiv.org/abs/2612.16496 ,Unlocking Compositional Visual Generation via Reinforcement Learning,0,laya,
+1432,Scene Graph,Scene Graph Generation,http://arxiv.org/abs/2612.16466 ,OmniSG: Omni-modal Scene Graph Parser,0,laya,
+1431,Scene Graph,Synthesis,http://arxiv.org/abs/2612.16032 ,CultureSim: Diverse Cultural Visual Generation via Perspective Simulation,0,laya,
 1430,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.15420 ,Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics,0,laya,
 1429,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.14580 ,AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction,0,laya,
 1428,Reasoning,Reasoning,http://arxiv.org/abs/2612.14188 ,When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models,0,laya,

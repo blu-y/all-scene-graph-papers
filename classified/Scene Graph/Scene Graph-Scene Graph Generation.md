@@ -1,9 +1,10 @@
 # Scene Graph - Scene Graph Generation
 
-220 Papers.
+221 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1432 | 26.12 | Scene Graph | Scene Graph Generation | 🤖 | [📎](http://arxiv.org/abs/2612.16466) | OmniSG: Omni-modal Scene Graph Parser | 0 |
 | 1418 | 26.12 | Scene Graph | Scene Graph Generation | 🤖 | [📎](http://arxiv.org/abs/2612.07312) | Geometry-Guided Relational Reasoning for Open-Vocabulary Scene Graph Generation | 0 |
 | 1413 | 26.12 | Scene Graph | Scene Graph Generation | 🤖 | [📎](http://arxiv.org/abs/2612.01741) | From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction | 0 |
 | 1389 | 26.11 | Scene Graph | Scene Graph Generation | 🤖 | [📎](http://arxiv.org/abs/2611.27529) | Fix Where It Fails: Root-Cause-Guided Agentic Harness Optimization for Scene Graph Generation | 0 |
