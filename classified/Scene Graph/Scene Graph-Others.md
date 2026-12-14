@@ -1,9 +1,10 @@
 # Scene Graph - Others
 
-7 Papers.
+8 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1436 | 26.12 | Scene Graph | Others | 🤖 | [📎](http://arxiv.org/abs/2612.17694) | Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference | 0 |
 | 318 | 22.09 | Scene Graph | Others | 👤 | [📎](http://arxiv.org/abs/2209.09093) | Scene Graph Modification as Incremental Structure Expanding | 0 |
 | 294 | 22.07 | Scene Graph | Others | 👤 | [📎](http://arxiv.org/abs/2207.03729) | GEMS: Scene Expansion using Generative Models of Graphs | 2 |
 | 160 | 21.02 | Scene Graph | Others | 👤 | [📎](http://arxiv.org/abs/2102.04760) | Improving Scene Graph Classification by Exploiting Knowledge from Texts | 17 |

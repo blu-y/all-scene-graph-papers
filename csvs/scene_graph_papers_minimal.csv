@@ -1,4 +1,5 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1436,Scene Graph,Others,http://arxiv.org/abs/2612.17694 ,Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference,0,laya,
 1435,Scene Graph,Synthesis,http://arxiv.org/abs/2612.17240 ,PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents,0,laya,
 1434,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.16950 ,Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs,0,laya,
 1433,Scene Graph,Synthesis,http://arxiv.org/abs/2612.16496 ,Unlocking Compositional Visual Generation via Reinforcement Learning,0,laya,
