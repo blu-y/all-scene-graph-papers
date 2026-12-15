@@ -1,4 +1,7 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1439,Others,Medical,http://arxiv.org/abs/2612.21425 ,Lost in Translation: Bridging What and Where in Reasoning Segmentation,0,laya,
+1438,Others,Medical,http://arxiv.org/abs/2612.20754 ,SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding,0,laya,
+1437,Robotics,Task-planning,http://arxiv.org/abs/2612.19910 ,Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning,0,laya,
 1436,Scene Graph,Others,http://arxiv.org/abs/2612.17694 ,Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference,0,laya,
 1435,Scene Graph,Synthesis,http://arxiv.org/abs/2612.17240 ,PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents,0,laya,
 1434,Scene Graph,3D Scene Graph,http://arxiv.org/abs/2612.16950 ,Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs,0,laya,
