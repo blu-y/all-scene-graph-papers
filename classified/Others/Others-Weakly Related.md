@@ -1,9 +1,10 @@
 # Others - Weakly Related
 
-63 Papers.
+64 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1441 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.24711) | Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation | 0 |
 | 1411 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.01178) | Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs | 0 |
 | 1398 | 26.11 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2611.32369) | Visual-State Graph Memory for Streaming Video Understanding | 0 |
 | 1397 | 26.11 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2611.32022) | Beyond Before-and-After Images: Evaluating Temporal Grounding in a Lightweight VLM for Disaster Assessment | 0 |

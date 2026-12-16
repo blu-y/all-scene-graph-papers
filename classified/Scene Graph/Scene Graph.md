@@ -1,9 +1,10 @@
 # Scene Graph
 
-708 Papers.
+709 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1440 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.23639) | GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images | 0 |
 | 1436 | 26.12 | Scene Graph | Others | 🤖 | [📎](http://arxiv.org/abs/2612.17694) | Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference | 0 |
 | 1435 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.17240) | PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents | 0 |
 | 1434 | 26.12 | Scene Graph | 3D Scene Graph | 🤖 | [📎](http://arxiv.org/abs/2612.16950) | Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs | 0 |

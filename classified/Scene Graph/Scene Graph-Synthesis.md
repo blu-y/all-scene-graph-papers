@@ -1,9 +1,10 @@
 # Scene Graph - Synthesis
 
-107 Papers.
+108 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1440 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.23639) | GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images | 0 |
 | 1435 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.17240) | PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents | 0 |
 | 1433 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.16496) | Unlocking Compositional Visual Generation via Reinforcement Learning | 0 |
 | 1431 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.16032) | CultureSim: Diverse Cultural Visual Generation via Perspective Simulation | 0 |

@@ -1,4 +1,6 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1441,Others,Weakly Related,http://arxiv.org/abs/2612.24711 ,"Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation",0,laya,
+1440,Scene Graph,Synthesis,http://arxiv.org/abs/2612.23639 ,GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images,0,laya,
 1439,Others,Medical,http://arxiv.org/abs/2612.21425 ,Lost in Translation: Bridging What and Where in Reasoning Segmentation,0,laya,
 1438,Others,Medical,http://arxiv.org/abs/2612.20754 ,SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding,0,laya,
 1437,Robotics,Task-planning,http://arxiv.org/abs/2612.19910 ,Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning,0,laya,
