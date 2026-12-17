@@ -1,9 +1,10 @@
 # Others - Weakly Related
 
-64 Papers.
+65 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1444 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.27166) | Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking | 0 |
 | 1441 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.24711) | Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation | 0 |
 | 1411 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.01178) | Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs | 0 |
 | 1398 | 26.11 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2611.32369) | Visual-State Graph Memory for Streaming Video Understanding | 0 |

@@ -1,4 +1,7 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1444,Others,Weakly Related,http://arxiv.org/abs/2612.27166 ,Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking,0,laya,
+1443,Robotics,Navigation,http://arxiv.org/abs/2612.26544 ,MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation,0,laya,
+1442,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2612.26301 ,NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome,0,laya,
 1441,Others,Weakly Related,http://arxiv.org/abs/2612.24711 ,"Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation",0,laya,
 1440,Scene Graph,Synthesis,http://arxiv.org/abs/2612.23639 ,GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images,0,laya,
 1439,Others,Medical,http://arxiv.org/abs/2612.21425 ,Lost in Translation: Bridging What and Where in Reasoning Segmentation,0,laya,
