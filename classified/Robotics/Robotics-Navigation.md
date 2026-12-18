@@ -1,9 +1,10 @@
 # Robotics - Navigation
 
-79 Papers.
+80 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1445 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.27440) | Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation | 0 |
 | 1443 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.26544) | MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation | 0 |
 | 1425 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.12086) | HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration | 0 |
 | 1393 | 26.11 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2611.29912) | SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems | 0 |

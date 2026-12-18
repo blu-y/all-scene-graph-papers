@@ -1,9 +1,10 @@
 # Robotics
 
-199 Papers.
+200 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1445 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.27440) | Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation | 0 |
 | 1443 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.26544) | MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation | 0 |
 | 1437 | 26.12 | Robotics | Task-planning | 🤖 | [📎](http://arxiv.org/abs/2612.19910) | Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning | 0 |
 | 1426 | 26.12 | Robotics | Manipulation | 🤖 | [📎](http://arxiv.org/abs/2612.13192) | GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling | 0 |
