@@ -1,4 +1,6 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1447,Reasoning,Reasoning,http://arxiv.org/abs/2612.30223 ,LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning,0,laya,
+1446,Reasoning,Grounding,http://arxiv.org/abs/2612.29801 ,Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection,0,laya,
 1445,Robotics,Navigation,http://arxiv.org/abs/2612.27440 ,Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation,0,laya,
 1444,Others,Weakly Related,http://arxiv.org/abs/2612.27166 ,Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking,0,laya,
 1443,Robotics,Navigation,http://arxiv.org/abs/2612.26544 ,MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation,0,laya,

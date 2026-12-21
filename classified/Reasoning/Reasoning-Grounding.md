@@ -1,9 +1,10 @@
 # Reasoning - Grounding
 
-29 Papers.
+30 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1446 | 26.12 | Reasoning | Grounding | 🤖 | [📎](http://arxiv.org/abs/2612.29801) | Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection | 0 |
 | 1320 | 26.09 | Reasoning | Grounding | 🤖 | [📎](http://arxiv.org/abs/2609.27890) | RelCheck: Dual-Evidence Spatial Grounding for VLM Hallucination Correction | 0 |
 | 1308 | 26.09 | Reasoning | Grounding | 🤖 | [📎](http://arxiv.org/abs/2609.18058) | Finder: Agentic Closed-Loop Object Finding for Embodied Grounding | 0 |
 | 1299 | 26.09 | Reasoning | Grounding | 🤖 | [📎](http://arxiv.org/abs/2609.19911) | CitySTAR: Structured and Topology-Aware Reasoning for Open-Vocabulary Urban 3D Grounding | 0 |
