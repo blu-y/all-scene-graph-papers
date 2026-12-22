@@ -1,9 +1,12 @@
 # Reasoning
 
-261 Papers.
+264 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1451 | 26.12 | Reasoning | Retrieval | 🤖 | [📎](http://arxiv.org/abs/2612.35226) | STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models | 0 |
+| 1449 | 26.12 | Reasoning | Grounding | 🤖 | [📎](http://arxiv.org/abs/2612.33199) | SpecGround: Agentic Visual Grounding via Dual-Graph Reasoning and Spectral Candidate Modeling | 0 |
+| 1448 | 26.12 | Reasoning | VQA | 🤖 | [📎](http://arxiv.org/abs/2612.33028) | Collaborative embodied question answering via scene-graph augmented memory probing | 0 |
 | 1447 | 26.12 | Reasoning | Reasoning | 🤖 | [📎](http://arxiv.org/abs/2612.30223) | LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning | 0 |
 | 1446 | 26.12 | Reasoning | Grounding | 🤖 | [📎](http://arxiv.org/abs/2612.29801) | Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection | 0 |
 | 1428 | 26.12 | Reasoning | Reasoning | 🤖 | [📎](http://arxiv.org/abs/2612.14188) | When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models | 0 |

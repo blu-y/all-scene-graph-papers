@@ -1,9 +1,10 @@
 # Reasoning - Retrieval
 
-30 Papers.
+31 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1451 | 26.12 | Reasoning | Retrieval | 🤖 | [📎](http://arxiv.org/abs/2612.35226) | STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models | 0 |
 | 1375 | 26.11 | Reasoning | Retrieval | 🤖 | [📎](http://arxiv.org/abs/2611.07517) | Embodied RAG++: Retrieval-Augmented Generation From What Exists to What Works in Embodied Scenes | 0 |
 | 1241 | 26.08 | Reasoning | Retrieval | 🤖 | [📎](http://arxiv.org/abs/2608.02056) | TBSG-Net: Temporal Bipartite Scene Graph Network for Fine-Grained Video Moment Retrieval | 0 |
 | 1179 | 26.06 | Reasoning | Retrieval | 🤖 | [📎](http://arxiv.org/abs/2606.15476) | FARM: Find Anything using Relational Spatial Memory | 0 |
