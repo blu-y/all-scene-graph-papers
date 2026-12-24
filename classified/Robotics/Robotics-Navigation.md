@@ -1,9 +1,10 @@
 # Robotics - Navigation
 
-81 Papers.
+82 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1453 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.38771) | Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs | 0 |
 | 1450 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.34800) | FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation | 0 |
 | 1445 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.27440) | Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation | 0 |
 | 1443 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.26544) | MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation | 0 |
