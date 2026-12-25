@@ -1,4 +1,5 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1454,Scene Graph,Others,http://arxiv.org/abs/2612.41457 ,Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions,0,laya,
 1453,Robotics,Navigation,http://arxiv.org/abs/2612.38771 ,Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs,0,laya,
 1452,Robotics,Task-planning,http://arxiv.org/abs/2612.38731 ,Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement,0,laya,
 1451,Reasoning,Retrieval,http://arxiv.org/abs/2612.35226 ,STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models,0,laya,

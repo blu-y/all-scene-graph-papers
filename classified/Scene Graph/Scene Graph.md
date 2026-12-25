@@ -1,9 +1,10 @@
 # Scene Graph
 
-710 Papers.
+711 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1454 | 26.12 | Scene Graph | Others | 🤖 | [📎](http://arxiv.org/abs/2612.41457) | Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions | 0 |
 | 1442 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.26301) | NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome | 0 |
 | 1440 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.23639) | GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images | 0 |
 | 1436 | 26.12 | Scene Graph | Others | 🤖 | [📎](http://arxiv.org/abs/2612.17694) | Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference | 0 |
