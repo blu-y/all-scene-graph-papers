@@ -1,9 +1,10 @@
 # Robotics
 
-203 Papers.
+204 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1455 | 26.12 | Robotics | Manipulation | 🤖 | [📎](http://arxiv.org/abs/2612.42007) | CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation | 0 |
 | 1453 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.38771) | Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs | 0 |
 | 1452 | 26.12 | Robotics | Task-planning | 🤖 | [📎](http://arxiv.org/abs/2612.38731) | Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement | 0 |
 | 1450 | 26.12 | Robotics | Navigation | 🤖 | [📎](http://arxiv.org/abs/2612.34800) | FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation | 0 |

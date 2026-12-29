@@ -1,9 +1,11 @@
 # Scene Graph
 
-711 Papers.
+713 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1457 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.43410) | Human-Scene Graph: Agentic Body-Aware Spatial Reasoning | 0 |
+| 1456 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.42579) | Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation | 0 |
 | 1454 | 26.12 | Scene Graph | Others | 🤖 | [📎](http://arxiv.org/abs/2612.41457) | Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions | 0 |
 | 1442 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.26301) | NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome | 0 |
 | 1440 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.23639) | GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images | 0 |

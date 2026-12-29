@@ -1,9 +1,10 @@
 # Robotics - Manipulation
 
-43 Papers.
+44 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1455 | 26.12 | Robotics | Manipulation | 🤖 | [📎](http://arxiv.org/abs/2612.42007) | CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation | 0 |
 | 1426 | 26.12 | Robotics | Manipulation | 🤖 | [📎](http://arxiv.org/abs/2612.13192) | GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling | 0 |
 | 1347 | 26.10 | Robotics | Manipulation | 🤖 | [📎](http://arxiv.org/abs/2610.12470) | Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration | 0 |
 | 1336 | 26.09 | Robotics | Manipulation | 🤖 | [📎](http://arxiv.org/abs/2609.39670) | From Local Whole-Body VLA Behaviors to Scene-Scale Aerial Manipulation | 0 |

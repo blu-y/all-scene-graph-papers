@@ -1,9 +1,10 @@
 # Others
 
-276 Papers.
+277 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1458 | 26.12 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2612.44374) | Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning | 0 |
 | 1444 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.27166) | Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking | 0 |
 | 1441 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.24711) | Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation | 0 |
 | 1439 | 26.12 | Others | Medical | 🤖 | [📎](http://arxiv.org/abs/2612.21425) | Lost in Translation: Bridging What and Where in Reasoning Segmentation | 0 |

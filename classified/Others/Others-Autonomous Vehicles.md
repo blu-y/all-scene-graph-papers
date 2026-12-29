@@ -1,9 +1,10 @@
 # Others - Autonomous Vehicles
 
-72 Papers.
+73 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1458 | 26.12 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2612.44374) | Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning | 0 |
 | 1409 | 26.11 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2611.41523) | Interpreting Driving World Models with Spatial Block-Sparse Features | 0 |
 | 1400 | 26.11 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2611.33878) | Off the Driven Path: Transferable Road Understanding in Driving VLAs | 0 |
 | 1390 | 26.11 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2611.28129) | Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks | 0 |
