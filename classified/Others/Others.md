@@ -1,9 +1,11 @@
 # Others
 
-277 Papers.
+279 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1461 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.46500) | A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results | 0 |
+| 1459 | 26.12 | Others | Medical | 🤖 | [📎](http://arxiv.org/abs/2612.45441) | SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs | 0 |
 | 1458 | 26.12 | Others | Autonomous Vehicles | 🤖 | [📎](http://arxiv.org/abs/2612.44374) | Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning | 0 |
 | 1444 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.27166) | Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking | 0 |
 | 1441 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.24711) | Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation | 0 |

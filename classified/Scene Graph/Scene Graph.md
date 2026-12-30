@@ -1,9 +1,10 @@
 # Scene Graph
 
-713 Papers.
+714 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1460 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.45514) | Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation | 0 |
 | 1457 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.43410) | Human-Scene Graph: Agentic Body-Aware Spatial Reasoning | 0 |
 | 1456 | 26.12 | Scene Graph | Synthesis | 🤖 | [📎](http://arxiv.org/abs/2612.42579) | Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation | 0 |
 | 1454 | 26.12 | Scene Graph | Others | 🤖 | [📎](http://arxiv.org/abs/2612.41457) | Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions | 0 |

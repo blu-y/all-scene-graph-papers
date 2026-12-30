@@ -1,4 +1,7 @@
 no,category,subcategory,arxiv_url,title,citations,source,additional_doi
+1461,Others,Weakly Related,http://arxiv.org/abs/2612.46500 ,A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results,0,laya,
+1460,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2612.45514 ,Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation,0,laya,
+1459,Others,Medical,http://arxiv.org/abs/2612.45441 ,SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs,0,laya,
 1458,Others,Autonomous Vehicles,http://arxiv.org/abs/2612.44374 ,Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning,0,laya,
 1457,Scene Graph,Dataset/Benchmark,http://arxiv.org/abs/2612.43410 ,Human-Scene Graph: Agentic Body-Aware Spatial Reasoning,0,laya,
 1456,Scene Graph,Synthesis,http://arxiv.org/abs/2612.42579 ,Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation,0,laya,

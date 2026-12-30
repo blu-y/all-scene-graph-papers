@@ -1,9 +1,10 @@
 # Others - Weakly Related
 
-65 Papers.
+66 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1461 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.46500) | A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results | 0 |
 | 1444 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.27166) | Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking | 0 |
 | 1441 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.24711) | Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation | 0 |
 | 1411 | 26.12 | Others | Weakly Related | 🤖 | [📎](http://arxiv.org/abs/2612.01178) | Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs | 0 |

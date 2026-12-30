@@ -1,9 +1,10 @@
 # Scene Graph - Dataset/Benchmark
 
-98 Papers.
+99 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1460 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.45514) | Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation | 0 |
 | 1457 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.43410) | Human-Scene Graph: Agentic Body-Aware Spatial Reasoning | 0 |
 | 1442 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.26301) | NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome | 0 |
 | 1427 | 26.12 | Scene Graph | Dataset/Benchmark | 🤖 | [📎](http://arxiv.org/abs/2612.13455) | ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes | 0 |

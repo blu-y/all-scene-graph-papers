@@ -1,9 +1,10 @@
 # Others - Medical
 
-45 Papers.
+46 Papers.
 
 | no | date | category | subcategory | sorted by | arXiv | title | citation |
 |---:|:---:|:---|:---|:---:|:---:|:---|---:|
+| 1459 | 26.12 | Others | Medical | 🤖 | [📎](http://arxiv.org/abs/2612.45441) | SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs | 0 |
 | 1439 | 26.12 | Others | Medical | 🤖 | [📎](http://arxiv.org/abs/2612.21425) | Lost in Translation: Bridging What and Where in Reasoning Segmentation | 0 |
 | 1438 | 26.12 | Others | Medical | 🤖 | [📎](http://arxiv.org/abs/2612.20754) | SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding | 0 |
 | 1392 | 26.11 | Others | Medical | 🤖 | [📎](http://arxiv.org/abs/2611.28901) | Gaze Graphs: A Scene-Level Representation of Visual Attention in the Operating Room | 0 |
